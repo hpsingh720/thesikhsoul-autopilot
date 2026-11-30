@@ -299,6 +299,18 @@
         "broll/pb-255165.mp4"
       ],
       "style": "glow"
+    },
+    {
+      "date": "2026-11-30",
+      "forDate": "2026-11-30",
+      "file": "reel-20261130-1002.mp4",
+      "kind": "hukamnama",
+      "quote": null,
+      "music": "music/tg-AgADnyAAAqcbUFQ.mp3",
+      "clips": [
+        "broll/pb-381105.mp4"
+      ],
+      "style": "simple"
     }
   ],
   "usedClips": [
@@ -339,6 +351,7 @@
     "pb-377080",
     "pb-217105",
     "pb-229452",
-    "pb-255165"
+    "pb-255165",
+    "pb-381105"
   ]
 }
