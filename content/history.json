@@ -347,6 +347,18 @@
         "broll/pb-201572.mp4"
       ],
       "style": "glow"
+    },
+    {
+      "date": "2026-12-04",
+      "forDate": "2026-12-04",
+      "file": "reel-20261204-1711.mp4",
+      "kind": "quote",
+      "quote": "Keep it between you and Him.\nNo need to tell this world!",
+      "music": "music/tg-AgAD5SIAAnuV8VU.mp3",
+      "clips": [
+        "broll/pb-212710.mp4"
+      ],
+      "style": "simple"
     }
   ],
   "usedClips": [
@@ -391,6 +403,7 @@
     "pb-381105",
     "pb-352186",
     "pb-154141",
-    "pb-201572"
+    "pb-201572",
+    "pb-212710"
   ]
 }
