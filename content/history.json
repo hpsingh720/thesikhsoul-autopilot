@@ -359,6 +359,18 @@
         "broll/pb-212710.mp4"
       ],
       "style": "simple"
+    },
+    {
+      "date": "2026-12-05",
+      "forDate": "2026-12-05",
+      "file": "reel-20261205-1014.mp4",
+      "kind": "quote",
+      "quote": "ਡੋਰ ਤੇਰੇ ਹੱਥ ਏ ਮਾਲਕਾ\nਤੂੰ ਜੋ ਕਰੇਂਗਾ ਸਾਨੂੰ ਸਿਰ ਮੱਥੇ",
+      "music": "music/tg-AgADUSEAAiBkeFQ.mp3",
+      "clips": [
+        "broll/pb-126921.mp4"
+      ],
+      "style": "shine"
     }
   ],
   "usedClips": [
@@ -404,6 +416,7 @@
     "pb-352186",
     "pb-154141",
     "pb-201572",
-    "pb-212710"
+    "pb-212710",
+    "pb-126921"
   ]
 }
