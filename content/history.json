@@ -371,6 +371,18 @@
         "broll/pb-126921.mp4"
       ],
       "style": "shine"
+    },
+    {
+      "date": "2026-12-06",
+      "forDate": "2026-12-06",
+      "file": "reel-20261206-0949.mp4",
+      "kind": "quote",
+      "quote": "Waheguru Ji 🙏",
+      "music": "music/tg-AgADZSQAAprekFY.mp3",
+      "clips": [
+        "broll/pb-245233.mp4"
+      ],
+      "style": "glow"
     }
   ],
   "usedClips": [
@@ -417,6 +429,7 @@
     "pb-154141",
     "pb-201572",
     "pb-212710",
-    "pb-126921"
+    "pb-126921",
+    "pb-245233"
   ]
 }
