@@ -407,6 +407,18 @@
         "broll/pb-285393.mp4"
       ],
       "style": "glow"
+    },
+    {
+      "date": "2026-12-09",
+      "forDate": "2026-12-09",
+      "file": "reel-20261209-1328.mp4",
+      "kind": "quote",
+      "quote": "When every door seemed closed, I found shrine at His place only! ✨️",
+      "music": "music/tg-AgADnyAAAqcbUFQ.mp3",
+      "clips": [
+        "broll/pb-149927.mp4"
+      ],
+      "style": "shine"
     }
   ],
   "usedClips": [
@@ -456,6 +468,7 @@
     "pb-126921",
     "pb-245233",
     "pb-285392",
-    "pb-285393"
+    "pb-285393",
+    "pb-149927"
   ]
 }
