@@ -419,6 +419,18 @@
         "broll/pb-149927.mp4"
       ],
       "style": "shine"
+    },
+    {
+      "date": "2026-12-10",
+      "forDate": "2026-12-10",
+      "file": "reel-20261210-1705.mp4",
+      "kind": "quote",
+      "quote": "Prayers work and tables turn ✨️",
+      "music": "music/tg-AgADoSAAAqcbUFQ.mp3",
+      "clips": [
+        "broll/pb-143635.mp4"
+      ],
+      "style": "glow"
     }
   ],
   "usedClips": [
@@ -469,6 +481,7 @@
     "pb-245233",
     "pb-285392",
     "pb-285393",
-    "pb-149927"
+    "pb-149927",
+    "pb-143635"
   ]
 }
