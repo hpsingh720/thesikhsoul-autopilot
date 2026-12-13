@@ -455,6 +455,18 @@
         "broll/pb-277976.mp4"
       ],
       "style": "glow"
+    },
+    {
+      "date": "2026-12-13",
+      "forDate": "2026-12-13",
+      "file": "reel-20261213-1549.mp4",
+      "kind": "quote",
+      "quote": "And if it doesnt\n\nhappen the way you wanted, it will happen in a better u way than you imagined, and that's the beauty god's plan",
+      "music": "music/tg-AgAD5SIAAnuV8VU.mp3",
+      "clips": [
+        "broll/pb-153821.mp4"
+      ],
+      "style": "shine"
     }
   ],
   "usedClips": [
@@ -508,6 +520,7 @@
     "pb-149927",
     "pb-143635",
     "pb-149928",
-    "pb-277976"
+    "pb-277976",
+    "pb-153821"
   ]
 }
