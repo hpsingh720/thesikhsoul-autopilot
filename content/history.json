@@ -467,6 +467,18 @@
         "broll/pb-153821.mp4"
       ],
       "style": "shine"
+    },
+    {
+      "date": "2026-12-14",
+      "forDate": "2026-12-14",
+      "file": "reel-20261214-1630.mp4",
+      "kind": "remembrance",
+      "quote": null,
+      "music": "music/tg-AgADUSEAAiBkeFQ.mp3",
+      "clips": [
+        "broll/pb-175492.mp4"
+      ],
+      "style": "simple"
     }
   ],
   "usedClips": [
@@ -521,6 +533,7 @@
     "pb-143635",
     "pb-149928",
     "pb-277976",
-    "pb-153821"
+    "pb-153821",
+    "pb-175492"
   ]
 }
