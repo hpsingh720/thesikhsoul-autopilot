@@ -479,6 +479,18 @@
         "broll/pb-175492.mp4"
       ],
       "style": "simple"
+    },
+    {
+      "date": "2026-12-15",
+      "forDate": "2026-12-15",
+      "file": "reel-20261215-2237.mp4",
+      "kind": "quote",
+      "quote": "This is what Peace feels like ❤️",
+      "music": "music/tg-AgADZSQAAprekFY.mp3",
+      "clips": [
+        "broll/pb-175495.mp4"
+      ],
+      "style": "strip"
     }
   ],
   "usedClips": [
@@ -534,6 +546,7 @@
     "pb-149928",
     "pb-277976",
     "pb-153821",
-    "pb-175492"
+    "pb-175492",
+    "pb-175495"
   ]
 }
