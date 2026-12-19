@@ -527,6 +527,18 @@
         "broll/pb-152622.mp4"
       ],
       "style": "simple"
+    },
+    {
+      "date": "2026-12-19",
+      "forDate": "2026-12-19",
+      "file": "reel-20261219-0811.mp4",
+      "kind": "quote",
+      "quote": "Two things i know for sure: Prayers work and tables turn",
+      "music": "music/tg-AgADoSAAAqcbUFQ.mp3",
+      "clips": [
+        "broll/pb-375104.mp4"
+      ],
+      "style": "strip"
     }
   ],
   "usedClips": [
@@ -586,6 +598,7 @@
     "pb-175495",
     "pb-202753",
     "pb-209004",
-    "pb-152622"
+    "pb-152622",
+    "pb-375104"
   ]
 }
