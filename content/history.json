@@ -575,6 +575,18 @@
         "broll/pb-154142.mp4"
       ],
       "style": "glow"
+    },
+    {
+      "date": "2026-12-23",
+      "forDate": "2026-12-23",
+      "file": "reel-20261223-0910.mp4",
+      "kind": "quote",
+      "quote": "God's ability to flip the script at any moment is unmatched",
+      "music": "music/tg-AgADUSEAAiBkeFQ.mp3",
+      "clips": [
+        "broll/pb-120219.mp4"
+      ],
+      "style": "strip"
     }
   ],
   "usedClips": [
@@ -638,6 +650,7 @@
     "pb-375104",
     "pb-185888",
     "pb-112326",
-    "pb-154142"
+    "pb-154142",
+    "pb-120219"
   ]
 }
