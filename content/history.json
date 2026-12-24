@@ -587,6 +587,18 @@
         "broll/pb-120219.mp4"
       ],
       "style": "strip"
+    },
+    {
+      "date": "2026-12-24",
+      "forDate": "2026-12-24",
+      "file": "reel-20261224-0913.mp4",
+      "kind": "hukamnama",
+      "quote": null,
+      "music": "music/tg-AgADZSQAAprekFY.mp3",
+      "clips": [
+        "broll/pb-198606.mp4"
+      ],
+      "style": "glow"
     }
   ],
   "usedClips": [
@@ -651,6 +663,7 @@
     "pb-185888",
     "pb-112326",
     "pb-154142",
-    "pb-120219"
+    "pb-120219",
+    "pb-198606"
   ]
 }
