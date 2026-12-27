@@ -623,6 +623,18 @@
         "broll/pb-389889.mp4"
       ],
       "style": "simple"
+    },
+    {
+      "date": "2026-12-27",
+      "forDate": "2026-12-27",
+      "file": "reel-20261227-0823.mp4",
+      "kind": "quote",
+      "quote": "God does not demand that we be perfect, but that we be perfectly honest about our imperfections!",
+      "music": "music/tg-AgADnyAAAqcbUFQ.mp3",
+      "clips": [
+        "broll/pb-240659.mp4"
+      ],
+      "style": "strip"
     }
   ],
   "usedClips": [
@@ -690,6 +702,7 @@
     "pb-120219",
     "pb-198606",
     "pb-278181",
-    "pb-389889"
+    "pb-389889",
+    "pb-240659"
   ]
 }
