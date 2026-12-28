@@ -635,6 +635,18 @@
         "broll/pb-240659.mp4"
       ],
       "style": "strip"
+    },
+    {
+      "date": "2026-12-28",
+      "forDate": "2026-12-28",
+      "file": "reel-20261228-0850.mp4",
+      "kind": "remembrance",
+      "quote": null,
+      "music": "music/tg-AgADoSAAAqcbUFQ.mp3",
+      "clips": [
+        "broll/pb-236188.mp4"
+      ],
+      "style": "simple"
     }
   ],
   "usedClips": [
@@ -703,6 +715,7 @@
     "pb-198606",
     "pb-278181",
     "pb-389889",
-    "pb-240659"
+    "pb-240659",
+    "pb-236188"
   ]
 }
