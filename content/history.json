@@ -659,6 +659,18 @@
         "broll/pb-236183.mp4"
       ],
       "style": "simple"
+    },
+    {
+      "date": "2026-12-30",
+      "forDate": "2026-12-30",
+      "file": "reel-20261230-0915.mp4",
+      "kind": "quote",
+      "quote": "Overthinking?\nTry Overpraying!",
+      "music": "music/tg-AgAD2CMAAswIYFQ.mp3",
+      "clips": [
+        "broll/pb-180969.mp4"
+      ],
+      "style": "glow"
     }
   ],
   "usedClips": [
@@ -729,6 +741,7 @@
     "pb-389889",
     "pb-240659",
     "pb-236188",
-    "pb-236183"
+    "pb-236183",
+    "pb-180969"
   ]
 }
