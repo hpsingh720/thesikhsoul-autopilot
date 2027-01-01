@@ -683,6 +683,18 @@
         "broll/pb-153554.mp4"
       ],
       "style": "strip"
+    },
+    {
+      "date": "2027-01-01",
+      "forDate": "2027-01-01",
+      "file": "reel-20270101-0933.mp4",
+      "kind": "hukamnama",
+      "quote": null,
+      "music": "music/tg-AgADUSEAAiBkeFQ.mp3",
+      "clips": [
+        "broll/pb-174265.mp4"
+      ],
+      "style": "glow"
     }
   ],
   "usedClips": [
@@ -755,6 +767,7 @@
     "pb-236188",
     "pb-236183",
     "pb-180969",
-    "pb-153554"
+    "pb-153554",
+    "pb-174265"
   ]
 }
